@@ -11,6 +11,8 @@ Operations:
 - DeleteAcmeEndpoint
 - DeleteAcmeExternalAccountBinding
 - DeleteCertificate
+- DeleteMemberCertificate
+- DeleteMemberCertificateAuthority
 - DescribeAcmeAccount
 - DescribeAcmeDomainValidation
 - DescribeAcmeEndpoint
@@ -20,6 +22,8 @@ Operations:
 - GetAccountConfiguration
 - GetAcmeExternalAccountBindingCredentials
 - GetCertificate
+- GetInventoryConfiguration
+- GetInventoryInsights
 - ImportCertificate
 - ListAcmeAccounts
 - ListAcmeDomainValidations
@@ -27,21 +31,32 @@ Operations:
 - ListAcmeExternalAccountBindings
 - ListCertificateDomainValidations
 - ListCertificates
+- ListInventoryFindings
+- ListInventoryRelatedResources
+- ListInventoryUsages
 - ListTagsForCertificate
 - ListTagsForResource
 - PutAccountConfiguration
+- PutInventoryConfiguration
 - RemoveTagsFromCertificate
 - RenewCertificate
+- RenewMemberCertificate
 - RequestCertificate
 - ResendValidationEmail
+- RestoreMemberCertificateAuthority
 - RevokeAcmeAccount
 - RevokeAcmeExternalAccountBinding
 - RevokeCertificate
+- RevokeMemberCertificate
+- RevokeMemberIssuedCertificate
 - SearchCertificates
+- SearchInventory
 - TagResource
 - UntagResource
 - UpdateAcmeDomainValidation
 - UpdateAcmeEndpoint
 - UpdateCertificateOptions
+- UpdateMemberCertificateAuthority
+- UpdateMemberCertificateOptions
 --------------------------------------------------------------------------------
 --------------------------------------------------------------------------------

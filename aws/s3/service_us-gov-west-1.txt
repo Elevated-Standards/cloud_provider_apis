@@ -36,6 +36,7 @@ Operations:
 - GetBucketAcl
 - GetBucketAnalyticsConfiguration
 - GetBucketCors
+- GetBucketDefaultStorageClass
 - GetBucketEncryption
 - GetBucketIntelligentTieringConfiguration
 - GetBucketInventoryConfiguration
@@ -65,6 +66,7 @@ Operations:
 - GetObjectRetention
 - GetObjectTagging
 - GetObjectTorrent
+- GetPart
 - GetPublicAccessBlock
 - HeadBucket
 - HeadObject
@@ -85,6 +87,7 @@ Operations:
 - PutBucketAcl
 - PutBucketAnalyticsConfiguration
 - PutBucketCors
+- PutBucketDefaultStorageClass
 - PutBucketEncryption
 - PutBucketIntelligentTieringConfiguration
 - PutBucketInventoryConfiguration

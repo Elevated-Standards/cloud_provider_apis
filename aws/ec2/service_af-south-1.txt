@@ -9,6 +9,7 @@ Operations:
 - AcceptTransitGatewayClientVpnAttachment
 - AcceptTransitGatewayMulticastDomainAssociations
 - AcceptTransitGatewayPeeringAttachment
+- AcceptTransitGatewaySseConnectAttachment
 - AcceptTransitGatewayVpcAttachment
 - AcceptVpcEndpointConnections
 - AcceptVpcPeeringConnection
@@ -139,6 +140,9 @@ Operations:
 - CreateRouteServerPeer
 - CreateRouteTable
 - CreateSecondaryNetwork
+- CreateSecondaryNetworkAcl
+- CreateSecondaryNetworkAclAssociation
+- CreateSecondaryNetworkAclEntries
 - CreateSecondarySubnet
 - CreateSecurityGroup
 - CreateSnapshot
@@ -171,6 +175,12 @@ Operations:
 - CreateVerifiedAccessGroup
 - CreateVerifiedAccessInstance
 - CreateVerifiedAccessTrustProvider
+- CreateVirtualEdgeNetworkGateway
+- CreateVirtualEdgeNetworkGatewayAllowedAdvertisement
+- CreateVirtualEdgeNetworkGatewayRouteTable
+- CreateVirtualEdgeNetworkGatewayRouteTableAssociation
+- CreateVirtualEdgeNetworkGatewayRoutes
+- CreateVirtualEdgeNetworkRouteServerPeer
 - CreateVolume
 - CreateVpc
 - CreateVpcBlockPublicAccessExclusion
@@ -241,6 +251,9 @@ Operations:
 - DeleteRouteServerPeer
 - DeleteRouteTable
 - DeleteSecondaryNetwork
+- DeleteSecondaryNetworkAcl
+- DeleteSecondaryNetworkAclAssociation
+- DeleteSecondaryNetworkAclEntries
 - DeleteSecondarySubnet
 - DeleteSecurityGroup
 - DeleteSnapshot
@@ -272,6 +285,12 @@ Operations:
 - DeleteVerifiedAccessGroup
 - DeleteVerifiedAccessInstance
 - DeleteVerifiedAccessTrustProvider
+- DeleteVirtualEdgeNetworkGateway
+- DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement
+- DeleteVirtualEdgeNetworkGatewayRouteTable
+- DeleteVirtualEdgeNetworkGatewayRouteTableAssociation
+- DeleteVirtualEdgeNetworkGatewayRoutes
+- DeleteVirtualEdgeNetworkRouteServerPeer
 - DeleteVolume
 - DeleteVpc
 - DeleteVpcBlockPublicAccessExclusion
@@ -425,6 +444,9 @@ Operations:
 - DescribeScheduledInstanceAvailability
 - DescribeScheduledInstances
 - DescribeSecondaryInterfaces
+- DescribeSecondaryNetworkAclAssociations
+- DescribeSecondaryNetworkAclEntries
+- DescribeSecondaryNetworkAcls
 - DescribeSecondaryNetworks
 - DescribeSecondarySubnets
 - DescribeSecurityGroupReferences
@@ -467,6 +489,14 @@ Operations:
 - DescribeVerifiedAccessInstanceLoggingConfigurations
 - DescribeVerifiedAccessInstances
 - DescribeVerifiedAccessTrustProviders
+- DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements
+- DescribeVirtualEdgeNetworkGatewayRouteTableAssociations
+- DescribeVirtualEdgeNetworkGatewayRouteTableFib
+- DescribeVirtualEdgeNetworkGatewayRouteTableRib
+- DescribeVirtualEdgeNetworkGatewayRouteTables
+- DescribeVirtualEdgeNetworkGatewayRoutes
+- DescribeVirtualEdgeNetworkGateways
+- DescribeVirtualEdgeNetworkRouteServerPeers
 - DescribeVolumeAttribute
 - DescribeVolumeStatus
 - DescribeVolumes
@@ -773,6 +803,7 @@ Operations:
 - RejectTransitGatewayClientVpnAttachment
 - RejectTransitGatewayMulticastDomainAssociations
 - RejectTransitGatewayPeeringAttachment
+- RejectTransitGatewaySseConnectAttachment
 - RejectTransitGatewayVpcAttachment
 - RejectVpcEndpointConnections
 - RejectVpcPeeringConnection

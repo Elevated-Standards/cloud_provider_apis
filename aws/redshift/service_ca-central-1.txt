@@ -111,6 +111,7 @@ Operations:
 - GetReservedNodeExchangeOfferings
 - GetResourcePolicy
 - ListRecommendations
+- ModifyAccountAttributes
 - ModifyAquaConfiguration
 - ModifyAuthenticationProfile
 - ModifyCluster

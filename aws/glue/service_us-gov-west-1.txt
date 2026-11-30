@@ -113,6 +113,7 @@ Operations:
 - GetBlueprintRun
 - GetBlueprintRuns
 - GetCatalog
+- GetCatalogDiscovery
 - GetCatalogImportStatus
 - GetCatalogs
 - GetClassifier
@@ -157,6 +158,7 @@ Operations:
 - GetJobRuns
 - GetJobUpgradeAnalysis
 - GetJobs
+- GetLineageNode
 - GetMLTaskRun
 - GetMLTaskRuns
 - GetMLTransform
@@ -181,6 +183,7 @@ Operations:
 - GetStatement
 - GetSystemLogsForJobRun
 - GetSystemLogsForSession
+- GetSystemTable
 - GetTable
 - GetTableOptimizer
 - GetTableVersion
@@ -236,9 +239,11 @@ Operations:
 - ListUsageProfiles
 - ListWorkflows
 - ModifyIntegration
+- PostLineageEvent
 - PublishDataQualityResultV2
 - PutAsset
 - PutAttachment
+- PutCatalogDiscovery
 - PutDataCatalogEncryptionSettings
 - PutDataCatalogExportConfiguration
 - PutDataQualityProfileAnnotation
@@ -309,6 +314,7 @@ Operations:
 - UpdateRegistry
 - UpdateSchema
 - UpdateSourceControlFromJob
+- UpdateSystemTable
 - UpdateTable
 - UpdateTableOptimizer
 - UpdateTrigger

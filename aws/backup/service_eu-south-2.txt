@@ -11,6 +11,7 @@ Operations:
 - CreateBackupVault
 - CreateFramework
 - CreateLegalHold
+- CreateLocalBackupVault
 - CreateLogicallyAirGappedBackupVault
 - CreateReportPlan
 - CreateRestoreAccessBackupVault
