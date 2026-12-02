@@ -3,10 +3,14 @@ Service ID        : ACM PCA
 API Version       : 2017-08-22
 Endpoint Prefix   : acm-pca
 Operations:
+- BatchCreateCertificateAuthorityReplica
 - CreateCertificateAuthority
+- CreateCertificateAuthorityAssociation
 - CreateCertificateAuthorityAuditReport
+- CreateCertificateAuthorityReplica
 - CreatePermission
 - DeleteCertificateAuthority
+- DeleteCertificateAuthorityAssociation
 - DeletePermission
 - DeletePolicy
 - DescribeCertificateAuthority
@@ -18,6 +22,8 @@ Operations:
 - ImportCertificateAuthorityCertificate
 - IssueCertificate
 - ListCertificateAuthorities
+- ListCertificateAuthorityAssociations
+- ListCertificateAuthorityReplicas
 - ListPermissions
 - ListTags
 - PutPolicy

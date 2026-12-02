@@ -18,6 +18,8 @@ Operations:
 - DescribeBudgetActionsForBudget
 - DescribeBudgetNotificationsForAccount
 - DescribeBudgetPerformanceHistory
+- DescribeBudgetSpend
+- DescribeBudgetSpendForPrincipal
 - DescribeBudgets
 - DescribeNotificationsForBudget
 - DescribeSubscribersForNotification

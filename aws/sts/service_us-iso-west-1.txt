@@ -10,10 +10,13 @@ Operations:
 - DecodeAuthorizationMessage
 - GetAccessKeyInfo
 - GetCallerIdentity
+- GetCertificate
 - GetDelegatedAccessToken
 - GetFederationToken
 - GetScopedCredentials
 - GetSessionToken
+- GetTrustBundles
 - GetWebIdentityToken
+- IssueWorkloadIdentityContext
 --------------------------------------------------------------------------------
 --------------------------------------------------------------------------------
