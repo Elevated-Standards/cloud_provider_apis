@@ -1,0 +1,8 @@
+Service Name      : startups
+Service ID        : Startups
+API Version       : 2026-05-15
+Endpoint Prefix   : startups
+Operations:
+- GetSpendSummary
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
