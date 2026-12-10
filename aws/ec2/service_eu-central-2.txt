@@ -530,6 +530,8 @@ Operations:
 - DisableAllowedImagesSettings
 - DisableApplicationStatusCheckSuppression
 - DisableAwsNetworkPerformanceMetricSubscription
+- DisableAwsOrganizationsFeature
+- DisableAwsOrganizationsManagement
 - DisableCapacityManager
 - DisableEbsEncryptionByDefault
 - DisableFastLaunch
@@ -573,6 +575,8 @@ Operations:
 - EnableAllowedImagesSettings
 - EnableApplicationStatusCheckSuppression
 - EnableAwsNetworkPerformanceMetricSubscription
+- EnableAwsOrganizationsFeature
+- EnableAwsOrganizationsManagement
 - EnableCapacityManager
 - EnableEbsEncryptionByDefault
 - EnableFastLaunch
@@ -605,6 +609,7 @@ Operations:
 - GetAssociatedEnclaveCertificateIamRoles
 - GetAssociatedIpv6PoolCidrs
 - GetAwsNetworkPerformanceData
+- GetAwsOrganizationsFeatureState
 - GetCapacityManagerAttributes
 - GetCapacityManagerMetricData
 - GetCapacityManagerMetricDimensions

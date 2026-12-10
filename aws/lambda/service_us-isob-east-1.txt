@@ -12,6 +12,7 @@ Operations:
 - CreateEventSourceMapping
 - CreateFunction
 - CreateFunctionUrlConfig
+- CreateLayer
 - DeleteAlias
 - DeleteCapacityProvider
 - DeleteCodeSigningConfig
@@ -22,6 +23,7 @@ Operations:
 - DeleteFunctionConcurrency
 - DeleteFunctionEventInvokeConfig
 - DeleteFunctionUrlConfig
+- DeleteLayer
 - DeleteLayerVersion
 - DeleteProvisionedConcurrencyConfig
 - DeleteResourcePolicy
@@ -41,6 +43,7 @@ Operations:
 - GetFunctionRecursionConfig
 - GetFunctionScalingConfig
 - GetFunctionUrlConfig
+- GetLayer
 - GetLayerVersion
 - GetLayerVersionByArn
 - GetLayerVersionPolicy
@@ -94,5 +97,6 @@ Operations:
 - UpdateFunctionConfiguration
 - UpdateFunctionEventInvokeConfig
 - UpdateFunctionUrlConfig
+- UpdateLayer
 --------------------------------------------------------------------------------
 --------------------------------------------------------------------------------

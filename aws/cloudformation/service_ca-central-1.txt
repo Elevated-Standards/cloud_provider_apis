@@ -21,6 +21,7 @@ Operations:
 - DeleteStack
 - DeleteStackInstances
 - DeleteStackSet
+- DeleteTypePolicy
 - DeregisterType
 - DescribeAccountLimits
 - DescribeChangeSet
@@ -53,6 +54,7 @@ Operations:
 - GetStackPolicy
 - GetTemplate
 - GetTemplateSummary
+- GetTypePolicy
 - ImportStacksToStackSet
 - ListChangeSets
 - ListExports
@@ -76,6 +78,7 @@ Operations:
 - ListTypeVersions
 - ListTypes
 - PublishType
+- PutTypePolicy
 - RecordHandlerProgress
 - RegisterPublisher
 - RegisterType

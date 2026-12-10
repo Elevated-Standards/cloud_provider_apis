@@ -45,6 +45,7 @@ Operations:
 - DeleteDataset
 - DeleteGateway
 - DeletePipeline
+- DeletePipelineExecutionArtifacts
 - DeletePortal
 - DeleteProject
 - DeleteTask
@@ -132,6 +133,7 @@ Operations:
 - PutDefaultEncryptionConfiguration
 - PutLoggingOptions
 - PutStorageConfiguration
+- RedrivePipelineExecution
 - StartPipelineExecution
 - StartQuery
 - StartSearch
