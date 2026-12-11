@@ -1,0 +1,63 @@
+Service Name      : appconfig
+Service ID        : AppConfig
+API Version       : 2019-10-09
+Endpoint Prefix   : appconfig
+Operations:
+- CreateApplication
+- CreateConfigurationProfile
+- CreateDeploymentStrategy
+- CreateEnvironment
+- CreateExperimentDefinition
+- CreateExtension
+- CreateExtensionAssociation
+- CreateHostedConfigurationVersion
+- DeleteApplication
+- DeleteConfigurationProfile
+- DeleteDeploymentStrategy
+- DeleteEnvironment
+- DeleteExperimentDefinition
+- DeleteExtension
+- DeleteExtensionAssociation
+- DeleteHostedConfigurationVersion
+- GetAccountSettings
+- GetApplication
+- GetConfiguration
+- GetConfigurationProfile
+- GetDeployment
+- GetDeploymentStrategy
+- GetEnvironment
+- GetExperimentDefinition
+- GetExperimentRun
+- GetExtension
+- GetExtensionAssociation
+- GetHostedConfigurationVersion
+- ListApplications
+- ListConfigurationProfiles
+- ListDeploymentStrategies
+- ListDeployments
+- ListEnvironments
+- ListExperimentDefinitions
+- ListExperimentRunEvents
+- ListExperimentRuns
+- ListExtensionAssociations
+- ListExtensions
+- ListHostedConfigurationVersions
+- ListTagsForResource
+- StartDeployment
+- StartExperimentRun
+- StopDeployment
+- StopExperimentRun
+- TagResource
+- UntagResource
+- UpdateAccountSettings
+- UpdateApplication
+- UpdateConfigurationProfile
+- UpdateDeploymentStrategy
+- UpdateEnvironment
+- UpdateExperimentDefinition
+- UpdateExperimentRun
+- UpdateExtension
+- UpdateExtensionAssociation
+- ValidateConfiguration
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------

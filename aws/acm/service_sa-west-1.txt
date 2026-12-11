@@ -1,0 +1,62 @@
+Service Name      : acm
+Service ID        : ACM
+API Version       : 2015-12-08
+Endpoint Prefix   : acm
+Operations:
+- AddTagsToCertificate
+- CreateAcmeDomainValidation
+- CreateAcmeEndpoint
+- CreateAcmeExternalAccountBinding
+- DeleteAcmeDomainValidation
+- DeleteAcmeEndpoint
+- DeleteAcmeExternalAccountBinding
+- DeleteCertificate
+- DeleteMemberCertificate
+- DeleteMemberCertificateAuthority
+- DescribeAcmeAccount
+- DescribeAcmeDomainValidation
+- DescribeAcmeEndpoint
+- DescribeAcmeExternalAccountBinding
+- DescribeCertificate
+- ExportCertificate
+- GetAccountConfiguration
+- GetAcmeExternalAccountBindingCredentials
+- GetCertificate
+- GetInventoryConfiguration
+- GetInventoryInsights
+- ImportCertificate
+- ListAcmeAccounts
+- ListAcmeDomainValidations
+- ListAcmeEndpoints
+- ListAcmeExternalAccountBindings
+- ListCertificateDomainValidations
+- ListCertificates
+- ListInventoryFindings
+- ListInventoryRelatedResources
+- ListInventoryUsages
+- ListTagsForCertificate
+- ListTagsForResource
+- PutAccountConfiguration
+- PutInventoryConfiguration
+- RemoveTagsFromCertificate
+- RenewCertificate
+- RenewMemberCertificate
+- RequestCertificate
+- ResendValidationEmail
+- RestoreMemberCertificateAuthority
+- RevokeAcmeAccount
+- RevokeAcmeExternalAccountBinding
+- RevokeCertificate
+- RevokeMemberCertificate
+- RevokeMemberIssuedCertificate
+- SearchCertificates
+- SearchInventory
+- TagResource
+- UntagResource
+- UpdateAcmeDomainValidation
+- UpdateAcmeEndpoint
+- UpdateCertificateOptions
+- UpdateMemberCertificateAuthority
+- UpdateMemberCertificateOptions
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------

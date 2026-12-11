@@ -1,0 +1,37 @@
+Service Name      : gameliftstreams
+Service ID        : GameLiftStreams
+API Version       : 2018-05-10
+Endpoint Prefix   : gameliftstreams
+Operations:
+- AddStreamGroupLocations
+- AssociateApplications
+- CreateApplication
+- CreateStreamGroup
+- CreateStreamSessionAdminShell
+- CreateStreamSessionConnection
+- CreateStreamUrl
+- DeleteApplication
+- DeleteStreamGroup
+- DisassociateApplications
+- ExportStreamSessionFiles
+- GetApplication
+- GetStreamGroup
+- GetStreamSession
+- GetStreamUrl
+- ListApplicationShaderCaches
+- ListApplications
+- ListStreamGroups
+- ListStreamSessions
+- ListStreamSessionsByAccount
+- ListStreamUrls
+- ListTagsForResource
+- RemoveStreamGroupLocations
+- RevokeStreamUrl
+- StartStreamSession
+- TagResource
+- TerminateStreamSession
+- UntagResource
+- UpdateApplication
+- UpdateStreamGroup
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------

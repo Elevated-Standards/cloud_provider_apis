@@ -1,0 +1,64 @@
+Service Name      : kinesis
+Service ID        : Kinesis
+API Version       : 2013-12-02
+Endpoint Prefix   : kinesis
+Operations:
+- AcknowledgeDeadLetterQueueRecords
+- AcknowledgeQueueRecords
+- AddTagsToStream
+- CreateChannel
+- CreateQueue
+- CreateStream
+- DecreaseStreamRetentionPeriod
+- DeleteChannel
+- DeleteQueue
+- DeleteResourcePolicy
+- DeleteStream
+- DeregisterStreamConsumer
+- DescribeAccountSettings
+- DescribeChannel
+- DescribeLimits
+- DescribeQueue
+- DescribeStream
+- DescribeStreamConsumer
+- DescribeStreamSummary
+- DisableEnhancedMonitoring
+- EnableEnhancedMonitoring
+- GetRecords
+- GetResourcePolicy
+- GetShardIterator
+- IncreaseStreamRetentionPeriod
+- ListChannels
+- ListQueues
+- ListShards
+- ListStreamConsumers
+- ListStreams
+- ListTagsForResource
+- ListTagsForStream
+- MergeShards
+- PutRecord
+- PutRecords
+- PutResourcePolicy
+- ReceiveDeadLetterQueueRecords
+- ReceiveQueueRecords
+- RegisterStreamConsumer
+- RemoveTagsFromStream
+- RestoreDeadLetterQueueRecords
+- SplitShard
+- StartStreamEncryption
+- StopStreamEncryption
+- SubscribeToShard
+- TagResource
+- UntagResource
+- UpdateAccountSettings
+- UpdateChannel
+- UpdateDeadLetterQueueRecordsVisibility
+- UpdateMaxRecordSize
+- UpdateQueue
+- UpdateQueueRecordsVisibility
+- UpdateShardCount
+- UpdateStreamMode
+- UpdateStreamRecordDistributionStrategy
+- UpdateStreamWarmThroughput
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------

@@ -1,0 +1,77 @@
+Service Name      : redshift-serverless
+Service ID        : Redshift Serverless
+API Version       : 2021-04-21
+Endpoint Prefix   : redshift-serverless
+Operations:
+- ConvertRecoveryPointToSnapshot
+- CreateCustomDomainAssociation
+- CreateEndpointAccess
+- CreateNamespace
+- CreateReservation
+- CreateRoleAssociation
+- CreateScheduledAction
+- CreateSnapshot
+- CreateSnapshotCopyConfiguration
+- CreateUsageLimit
+- CreateWorkgroup
+- DeleteCustomDomainAssociation
+- DeleteEndpointAccess
+- DeleteNamespace
+- DeleteResourcePolicy
+- DeleteRoleAssociation
+- DeleteScheduledAction
+- DeleteSnapshot
+- DeleteSnapshotCopyConfiguration
+- DeleteUsageLimit
+- DeleteWorkgroup
+- GetCredentials
+- GetCustomDomainAssociation
+- GetEndpointAccess
+- GetExpressConfiguration
+- GetIdentityCenterAuthToken
+- GetNamespace
+- GetRecoveryPoint
+- GetReservation
+- GetReservationOffering
+- GetResourcePolicy
+- GetScheduledAction
+- GetSnapshot
+- GetTableRestoreStatus
+- GetTrack
+- GetUsageLimit
+- GetWorkgroup
+- ListCustomDomainAssociations
+- ListEndpointAccess
+- ListManagedWorkgroups
+- ListNamespaces
+- ListRecoveryPoints
+- ListReservationOfferings
+- ListReservations
+- ListRoleAssociations
+- ListScheduledActions
+- ListSnapshotCopyConfigurations
+- ListSnapshots
+- ListTableRestoreStatus
+- ListTagsForResource
+- ListTracks
+- ListUsageLimits
+- ListWorkgroups
+- PutResourcePolicy
+- RestoreFromRecoveryPoint
+- RestoreFromSnapshot
+- RestoreTableFromRecoveryPoint
+- RestoreTableFromSnapshot
+- TagResource
+- UntagResource
+- UpdateCustomDomainAssociation
+- UpdateEndpointAccess
+- UpdateExpressConfiguration
+- UpdateLakehouseConfiguration
+- UpdateNamespace
+- UpdateScheduledAction
+- UpdateSnapshot
+- UpdateSnapshotCopyConfiguration
+- UpdateUsageLimit
+- UpdateWorkgroup
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------

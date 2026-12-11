@@ -1,0 +1,22 @@
+Service Name      : sts
+Service ID        : STS
+API Version       : 2011-06-15
+Endpoint Prefix   : sts
+Operations:
+- AssumeRole
+- AssumeRoleWithSAML
+- AssumeRoleWithWebIdentity
+- AssumeRoot
+- DecodeAuthorizationMessage
+- GetAccessKeyInfo
+- GetCallerIdentity
+- GetCertificate
+- GetDelegatedAccessToken
+- GetFederationToken
+- GetScopedCredentials
+- GetSessionToken
+- GetTrustBundles
+- GetWebIdentityToken
+- IssueWorkloadIdentityContext
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
