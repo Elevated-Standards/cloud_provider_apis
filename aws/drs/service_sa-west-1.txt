@@ -1,0 +1,77 @@
+Service Name      : drs
+Service ID        : drs
+API Version       : 2020-02-26
+Endpoint Prefix   : drs
+Operations:
+- AssociateSourceNetworkStack
+- CancelRecoveryPlanExecution
+- CreateExtendedSourceServer
+- CreateLaunchConfigurationTemplate
+- CreateRecoveryPlan
+- CreateRecoveryPlanStep
+- CreateReplicationConfigurationTemplate
+- CreateSourceNetwork
+- DeleteJob
+- DeleteLaunchAction
+- DeleteLaunchConfigurationTemplate
+- DeleteRecoveryInstance
+- DeleteRecoveryPlan
+- DeleteRecoveryPlanExecution
+- DeleteRecoveryPlanStep
+- DeleteReplicationConfigurationTemplate
+- DeleteSourceNetwork
+- DeleteSourceServer
+- DescribeJobLogItems
+- DescribeJobs
+- DescribeLaunchConfigurationTemplates
+- DescribeRecoveryInstances
+- DescribeRecoverySnapshots
+- DescribeReplicationConfigurationTemplates
+- DescribeSourceNetworks
+- DescribeSourceServers
+- DisconnectRecoveryInstance
+- DisconnectSourceServer
+- ExportSourceNetworkCfnTemplate
+- GetFailbackReplicationConfiguration
+- GetLaunchConfiguration
+- GetRecoveryPlan
+- GetRecoveryPlanExecution
+- GetRecoveryPlanExecutionStep
+- GetRecoveryPlanStep
+- GetReplicationConfiguration
+- InitializeService
+- ListExtensibleSourceServers
+- ListLaunchActions
+- ListRecoveryPlanExecutionSteps
+- ListRecoveryPlanExecutions
+- ListRecoveryPlanSteps
+- ListRecoveryPlans
+- ListStagingAccounts
+- ListTagsForResource
+- PutLaunchAction
+- ReorderRecoveryPlanSteps
+- RetryDataReplication
+- RetryRecoveryPlanExecutionStep
+- ReverseReplication
+- StartFailbackLaunch
+- StartRecovery
+- StartRecoveryPlanExecution
+- StartReplication
+- StartSourceNetworkRecovery
+- StartSourceNetworkReplication
+- StopFailback
+- StopReplication
+- StopSourceNetworkReplication
+- TagResource
+- TerminateRecoveryInstances
+- UntagResource
+- UpdateFailbackReplicationConfiguration
+- UpdateLaunchConfiguration
+- UpdateLaunchConfigurationTemplate
+- UpdateRecoveryPlan
+- UpdateRecoveryPlanExecutionStep
+- UpdateRecoveryPlanStep
+- UpdateReplicationConfiguration
+- UpdateReplicationConfigurationTemplate
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
