@@ -5,6 +5,7 @@ Endpoint Prefix   : lambda
 Operations:
 - AddLayerVersionPermission
 - AddPermission
+- CancelDurableExecutionJob
 - CheckpointDurableExecution
 - CreateAlias
 - CreateCapacityProvider
@@ -33,6 +34,7 @@ Operations:
 - GetCodeSigningConfig
 - GetDurableExecution
 - GetDurableExecutionHistory
+- GetDurableExecutionJob
 - GetDurableExecutionState
 - GetEventSourceMapping
 - GetFunction
@@ -57,6 +59,7 @@ Operations:
 - ListAliases
 - ListCapacityProviders
 - ListCodeSigningConfigs
+- ListDurableExecutionJobs
 - ListDurableExecutionsByFunction
 - ListEventSourceMappings
 - ListFunctionEventInvokeConfigs
@@ -87,6 +90,7 @@ Operations:
 - SendDurableExecutionCallbackHeartbeat
 - SendDurableExecutionCallbackSuccess
 - StopDurableExecution
+- StopDurableExecutionsByFunction
 - TagResource
 - UntagResource
 - UpdateAlias

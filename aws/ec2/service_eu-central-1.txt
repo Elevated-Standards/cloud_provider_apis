@@ -746,6 +746,7 @@ Operations:
 - ModifyPublicIpDnsNameOptions
 - ModifyReservedInstances
 - ModifyRouteServer
+- ModifySecurityGroupAttribute
 - ModifySecurityGroupRules
 - ModifySnapshotAttribute
 - ModifySnapshotTier
@@ -834,6 +835,7 @@ Operations:
 - ResetImageAttribute
 - ResetInstanceAttribute
 - ResetNetworkInterfaceAttribute
+- ResetSecurityGroupAttribute
 - ResetSnapshotAttribute
 - RestoreAddressToClassic
 - RestoreImageFromRecycleBin
