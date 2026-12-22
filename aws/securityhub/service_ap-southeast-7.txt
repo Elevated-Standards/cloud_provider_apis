@@ -28,6 +28,8 @@ Operations:
 - CreateFindingAggregator
 - CreateInsight
 - CreateMembers
+- CreateProviderDeployment
+- CreateProviderTenant
 - CreateTicketV2
 - DeclineInvitations
 - DeleteActionTarget
@@ -40,6 +42,8 @@ Operations:
 - DeleteInsight
 - DeleteInvitations
 - DeleteMembers
+- DeleteProviderDeployment
+- DeleteProviderTenant
 - DescribeActionTargets
 - DescribeHub
 - DescribeOrganizationConfiguration
@@ -82,6 +86,8 @@ Operations:
 - GetInvitationsCount
 - GetMasterAccount
 - GetMembers
+- GetProviderDeployment
+- GetProviderTenant
 - GetRecommendedPolicyV2
 - GetRemediationsV2
 - GetResourcesStatisticsV2
@@ -107,13 +113,17 @@ Operations:
 - ListInvitations
 - ListMembers
 - ListOrganizationAdminAccounts
+- ListProviderDeployments
+- ListProviderTenants
 - ListSecurityControlDefinitions
 - ListStandardsControlAssociations
 - ListTagsForResource
+- PutProviderParameters
 - RegisterConnectorV2
 - StartConfigurationPolicyAssociation
 - StartConfigurationPolicyDisassociation
 - StartExportJobV2
+- StartProviderDeployment
 - TagResource
 - UntagResource
 - UpdateActionTarget
@@ -126,6 +136,8 @@ Operations:
 - UpdateFindings
 - UpdateInsight
 - UpdateOrganizationConfiguration
+- UpdateProviderDeployment
+- UpdateProviderTenant
 - UpdateSecurityControl
 - UpdateSecurityHubConfiguration
 - UpdateSecurityHubV2
