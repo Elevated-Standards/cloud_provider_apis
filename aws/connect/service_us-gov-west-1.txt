@@ -36,6 +36,8 @@ Operations:
 - ClaimPhoneNumber
 - CompleteAttachedFileUpload
 - CreateAgentStatus
+- CreateAnalyticsDashboard
+- CreateAnalyticsWidget
 - CreateAttachedFile
 - CreateAuthCode
 - CreateContact
@@ -79,6 +81,8 @@ Operations:
 - CreateWorkspacePage
 - DeactivateEvaluationForm
 - DeleteAllEntitySessions
+- DeleteAnalyticsDashboard
+- DeleteAnalyticsWidget
 - DeleteAttachedFile
 - DeleteContactData
 - DeleteContactEvaluation
@@ -121,6 +125,8 @@ Operations:
 - DeleteWorkspaceMedia
 - DeleteWorkspacePage
 - DescribeAgentStatus
+- DescribeAnalyticsDashboard
+- DescribeAnalyticsWidget
 - DescribeAttachedFilesConfiguration
 - DescribeAuthenticationProfile
 - DescribeContact
@@ -196,8 +202,10 @@ Operations:
 - ImportPhoneNumber
 - ImportWorkspaceMedia
 - ListAgentStatuses
+- ListAnalyticsDashboards
 - ListAnalyticsDataAssociations
 - ListAnalyticsDataLakeDataSets
+- ListAnalyticsWidgets
 - ListApprovedOrigins
 - ListAssociatedContacts
 - ListAttachedFilesConfigurations
@@ -278,6 +286,8 @@ Operations:
 - ResumeContact
 - ResumeContactRecording
 - SearchAgentStatuses
+- SearchAnalyticsDashboards
+- SearchAnalyticsWidgets
 - SearchAvailablePhoneNumbers
 - SearchContactEvaluations
 - SearchContactFlowModules
@@ -338,6 +348,10 @@ Operations:
 - UntagContact
 - UntagResource
 - UpdateAgentStatus
+- UpdateAnalyticsDashboardContent
+- UpdateAnalyticsDashboardMetadata
+- UpdateAnalyticsWidgetContent
+- UpdateAnalyticsWidgetMetadata
 - UpdateAttachedFilesConfiguration
 - UpdateAuthenticationProfile
 - UpdateContact
