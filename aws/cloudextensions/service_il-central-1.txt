@@ -1,0 +1,23 @@
+Service Name      : cloudextensions
+Service ID        : CloudExtensions
+API Version       : 2026-11-29
+Endpoint Prefix   : cloudextensions
+Operations:
+- CreateProfile
+- CreateProfileEntry
+- DeleteProfile
+- DeleteProfileEntry
+- GetExtension
+- GetProfile
+- GetProfileEntry
+- ListExtensionVersions
+- ListExtensions
+- ListProfileEntries
+- ListProfiles
+- ListTagsForResource
+- TagResource
+- UntagResource
+- UpdateProfile
+- UpdateProfileEntry
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------

@@ -35,7 +35,9 @@ Operations:
 - AdminUpdateDeviceStatus
 - AdminUpdateUserAttributes
 - AdminUserGlobalSignOut
+- AssociateManagedLoginBranding
 - AssociateSoftwareToken
+- AssociateTerms
 - CancelPointInTimeRecovery
 - ChangePassword
 - CompleteWebAuthnRegistration
@@ -80,6 +82,8 @@ Operations:
 - DescribeUserPool
 - DescribeUserPoolClient
 - DescribeUserPoolDomain
+- DisassociateManagedLoginBranding
+- DisassociateTerms
 - ForgetDevice
 - ForgotPassword
 - GetCSVHeader
@@ -107,10 +111,13 @@ Operations:
 - ListDevices
 - ListGroups
 - ListIdentityProviders
+- ListManagedLoginBrandingAssociations
+- ListManagedLoginBrandings
 - ListPointInTimeRecoveries
 - ListResourceServers
 - ListTagsForResource
 - ListTerms
+- ListTermsAssociations
 - ListUserImportJobs
 - ListUserPoolClientSecrets
 - ListUserPoolClients
