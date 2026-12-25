@@ -172699,6 +172699,23 @@ Operations:
 - PATCH /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Discovery/workspaces/{workspaceName}/projects/{projectName}
 - DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Discovery/workspaces/{workspaceName}/projects/{projectName}
 --------------------------------------------------------------------------------
+Service Name        : Microsoft.FoundryLocal management service
+API Version         : 2026-12-01-preview
+Resource Provider   : foundrylocal
+Operations:
+- GET /providers/Microsoft.FoundryLocal/operations
+- GET /subscriptions/{subscriptionId}/providers/Microsoft.FoundryLocal/modelsServices
+- GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.FoundryLocal/modelsServices
+- GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.FoundryLocal/modelsServices/{modelsServiceName}
+- PUT /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.FoundryLocal/modelsServices/{modelsServiceName}
+- PATCH /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.FoundryLocal/modelsServices/{modelsServiceName}
+- DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.FoundryLocal/modelsServices/{modelsServiceName}
+- GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.FoundryLocal/modelsServices/{modelsServiceName}/modelDeployments
+- GET /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.FoundryLocal/modelsServices/{modelsServiceName}/modelDeployments/{modelDeploymentName}
+- PUT /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.FoundryLocal/modelsServices/{modelsServiceName}/modelDeployments/{modelDeploymentName}
+- PATCH /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.FoundryLocal/modelsServices/{modelsServiceName}/modelDeployments/{modelDeploymentName}
+- DELETE /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.FoundryLocal/modelsServices/{modelsServiceName}/modelDeployments/{modelDeploymentName}
+--------------------------------------------------------------------------------
 Service Name        : Test Base
 API Version         : 2020-12-16-preview
 Resource Provider   : testbase
