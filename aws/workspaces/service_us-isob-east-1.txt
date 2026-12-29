@@ -108,6 +108,7 @@ Operations:
 - ModifyStreamingProperties
 - ModifyWorkspaceAccessProperties
 - ModifyWorkspaceCreationProperties
+- ModifyWorkspaceIamProperties
 - ModifyWorkspaceProperties
 - ModifyWorkspaceState
 - RebootWorkspaces
