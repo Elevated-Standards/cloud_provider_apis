@@ -1,0 +1,29 @@
+Service Name      : identitystore
+Service ID        : identitystore
+API Version       : 2020-06-15
+Endpoint Prefix   : identitystore
+Operations:
+- CreateGroup
+- CreateGroupMembership
+- CreateUser
+- DeleteGroup
+- DeleteGroupMembership
+- DeleteUser
+- DescribeGroup
+- DescribeGroupMembership
+- DescribeIdentityStore
+- DescribeUser
+- GetGroupId
+- GetGroupMembershipId
+- GetUserId
+- IsMemberInGroups
+- ListGroupMemberships
+- ListGroupMembershipsForMember
+- ListGroups
+- ListIdentityStores
+- ListUsers
+- UpdateGroup
+- UpdateIdentityStore
+- UpdateUser
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------

@@ -308,6 +308,7 @@ Operations:
 - SearchRoutingProfiles
 - SearchRules
 - SearchSecurityProfiles
+- SearchTaskTemplates
 - SearchTestCases
 - SearchUserHierarchyGroups
 - SearchUsers
